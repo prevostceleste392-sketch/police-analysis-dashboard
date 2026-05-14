@@ -1,0 +1,321 @@
+{
+  "fraud_types": [
+    {
+      "id": "shuadan",
+      "name": "刷单",
+      "category": "new",
+      "sort_order": 1,
+      "description": "通过刷单返利、兼职做任务等方式诱骗受害人",
+      "keywords": [
+        { "pattern": "刷单", "weight": 10, "is_regex": false },
+        { "pattern": "返利+任务", "weight": 8, "is_regex": false },
+        { "pattern": "兼职+(赚钱|被骗)", "weight": 8, "is_regex": true },
+        { "pattern": "网上兼职", "weight": 8, "is_regex": false },
+        { "pattern": "做任务", "weight": 6, "is_regex": false },
+        { "pattern": "公益+赚钱", "weight": 8, "is_regex": false },
+        { "pattern": "推广+(流量|店铺)", "weight": 6, "is_regex": true }
+      ]
+    },
+    {
+      "id": "touzi",
+      "name": "投资",
+      "category": "new",
+      "sort_order": 2,
+      "description": "虚假投资理财、杀猪盘、炒股期货虚拟货币等",
+      "keywords": [
+        { "pattern": "炒股", "weight": 10, "is_regex": false },
+        { "pattern": "杀猪盘", "weight": 10, "is_regex": false },
+        { "pattern": "买卖股票", "weight": 10, "is_regex": false },
+        { "pattern": "投资", "weight": 8, "is_regex": false },
+        { "pattern": "理财", "weight": 8, "is_regex": false },
+        { "pattern": "股票", "weight": 8, "is_regex": false },
+        { "pattern": "期货", "weight": 8, "is_regex": false },
+        { "pattern": "虚拟货币", "weight": 8, "is_regex": false },
+        { "pattern": "数字货币", "weight": 8, "is_regex": false }
+      ]
+    },
+    {
+      "id": "youxi",
+      "name": "游戏",
+      "category": "new",
+      "sort_order": 3,
+      "description": "游戏代练、装备交易、账号交易等",
+      "keywords": [
+        { "pattern": "代练", "weight": 10, "is_regex": false },
+        { "pattern": "游戏+装备", "weight": 8, "is_regex": false },
+        { "pattern": "游戏+保证金", "weight": 8, "is_regex": false },
+        { "pattern": "点券", "weight": 8, "is_regex": false },
+        { "pattern": "游戏币", "weight": 8, "is_regex": false },
+        { "pattern": "账号交易", "weight": 8, "is_regex": false },
+        { "pattern": "游戏", "weight": 5, "is_regex": false },
+        { "pattern": "皮肤", "weight": 5, "is_regex": false }
+      ]
+    },
+    {
+      "id": "maokefu",
+      "name": "冒充客服",
+      "category": "new",
+      "sort_order": 4,
+      "description": "冒充电商/平台客服，以退款理赔为由诈骗",
+      "keywords": [
+        { "pattern": "冒充客服", "weight": 10, "is_regex": false },
+        { "pattern": "自称.*客服", "weight": 10, "is_regex": true },
+        { "pattern": "官方客服", "weight": 10, "is_regex": false },
+        { "pattern": "冒充官方", "weight": 10, "is_regex": false },
+        { "pattern": "百万保障", "weight": 10, "is_regex": false },
+        { "pattern": "客服+退款", "weight": 8, "is_regex": false }
+      ]
+    },
+    {
+      "id": "daikuan",
+      "name": "贷款",
+      "category": "new",
+      "sort_order": 5,
+      "description": "虚假贷款、网贷、征信修复等",
+      "keywords": [
+        { "pattern": "贷款", "weight": 8, "is_regex": false },
+        { "pattern": "网贷", "weight": 8, "is_regex": false },
+        { "pattern": "放款+手续费", "weight": 8, "is_regex": false },
+        { "pattern": "征信", "weight": 6, "is_regex": false }
+      ]
+    },
+    {
+      "id": "gongjianfa",
+      "name": "冒充公检法",
+      "category": "new",
+      "sort_order": 6,
+      "description": "冒充公安、检察院、法院，以涉嫌犯罪为由诈骗",
+      "keywords": [
+        { "pattern": "冒充公检法", "weight": 10, "is_regex": false },
+        { "pattern": "冒充警察", "weight": 10, "is_regex": false },
+        { "pattern": "冒充公安", "weight": 10, "is_regex": false },
+        { "pattern": "冒充.*警察", "weight": 10, "is_regex": true },
+        { "pattern": "冒充.*公安", "weight": 10, "is_regex": true },
+        { "pattern": "自称.*公安", "weight": 10, "is_regex": true },
+        { "pattern": "自称.*警察", "weight": 10, "is_regex": true },
+        { "pattern": "安全账户", "weight": 10, "is_regex": false },
+        { "pattern": "涉嫌诈骗+配合调查", "weight": 10, "is_regex": false },
+        { "pattern": "涉嫌洗钱", "weight": 8, "is_regex": false }
+      ]
+    },
+    {
+      "id": "maoshuren",
+      "name": "冒充熟人",
+      "category": "new",
+      "sort_order": 7,
+      "description": "冒充领导、老板、同学、朋友等实施诈骗",
+      "keywords": [
+        { "pattern": "冒充领导", "weight": 10, "is_regex": false },
+        { "pattern": "冒充老板", "weight": 10, "is_regex": false },
+        { "pattern": "冒充熟人", "weight": 10, "is_regex": false },
+        { "pattern": "冒充同学", "weight": 10, "is_regex": false },
+        { "pattern": "冒充朋友", "weight": 10, "is_regex": false }
+      ]
+    },
+    {
+      "id": "hunlian",
+      "name": "婚恋交友",
+      "category": "new",
+      "sort_order": 8,
+      "description": "通过婚恋交友平台实施的裸聊、感情骗局等",
+      "keywords": [
+        { "pattern": "裸聊", "weight": 10, "is_regex": false },
+        { "pattern": "婚恋", "weight": 8, "is_regex": false },
+        { "pattern": "相亲", "weight": 8, "is_regex": false }
+      ]
+    },
+    {
+      "id": "yuepao",
+      "name": "约炮",
+      "category": "new",
+      "sort_order": 9,
+      "description": "以约炮、招嫖等为诱饵实施诈骗",
+      "keywords": [
+        { "pattern": "招嫖", "weight": 10, "is_regex": false },
+        { "pattern": "约炮", "weight": 8, "is_regex": false },
+        { "pattern": "约炮+(刷单|做任务)", "weight": 11, "is_regex": true },
+        { "pattern": "同城+(约|上门)", "weight": 6, "is_regex": true },
+        { "pattern": "色情网站", "weight": 6, "is_regex": false },
+        { "pattern": "看黄片", "weight": 6, "is_regex": false }
+      ]
+    },
+    {
+      "id": "xujia_fuwu",
+      "name": "虚假服务",
+      "category": "new",
+      "sort_order": 10,
+      "description": "虚假维修、拼车、办证、代考等服务类诈骗",
+      "keywords": [
+        { "pattern": "虚假服务", "weight": 10, "is_regex": false },
+        { "pattern": "维修", "weight": 8, "is_regex": false },
+        { "pattern": "上门维修", "weight": 8, "is_regex": false },
+        { "pattern": "拼车+定金", "weight": 8, "is_regex": false },
+        { "pattern": "买.*证", "weight": 8, "is_regex": true },
+        { "pattern": "办证", "weight": 8, "is_regex": false },
+        { "pattern": "代考", "weight": 8, "is_regex": false },
+        { "pattern": "违章", "weight": 8, "is_regex": false },
+        { "pattern": "律师+被骗", "weight": 8, "is_regex": false },
+        { "pattern": "门票+被骗", "weight": 8, "is_regex": false },
+        { "pattern": "报名费", "weight": 6, "is_regex": false },
+        { "pattern": "拼车+被骗", "weight": 6, "is_regex": false }
+      ]
+    },
+    {
+      "id": "xujia_gouwu",
+      "name": "虚假购物",
+      "category": "new",
+      "sort_order": 11,
+      "description": "虚假商品交易、网购被骗、不发货等",
+      "keywords": [
+        { "pattern": "虚假购物", "weight": 10, "is_regex": false },
+        { "pattern": "1688", "weight": 8, "is_regex": false },
+        { "pattern": "网上买", "weight": 8, "is_regex": false },
+        { "pattern": "未发货", "weight": 8, "is_regex": false },
+        { "pattern": "不发货", "weight": 8, "is_regex": false },
+        { "pattern": "卖.{1,6}为由", "weight": 8, "is_regex": true },
+        { "pattern": "出售.{1,6}方式", "weight": 8, "is_regex": true },
+        { "pattern": "(卖狗|卖猫|比熊)+被骗", "weight": 8, "is_regex": true },
+        { "pattern": "闲鱼+被骗", "weight": 8, "is_regex": false },
+        { "pattern": "网购+被骗", "weight": 6, "is_regex": false },
+        { "pattern": "定金+(被骗|失联)", "weight": 6, "is_regex": true },
+        { "pattern": "买.{1,10}被骗", "weight": 6, "is_regex": true }
+      ]
+    },
+    {
+      "id": "qita_zhengfu",
+      "name": "冒充政府（补贴退税）",
+      "category": "new",
+      "sort_order": 12,
+      "description": "以退税、补贴、助学金为由冒充政府诈骗",
+      "keywords": [
+        { "pattern": "退税", "weight": 10, "is_regex": false },
+        { "pattern": "补贴", "weight": 8, "is_regex": false },
+        { "pattern": "助学金", "weight": 8, "is_regex": false }
+      ]
+    },
+    {
+      "id": "tuifei",
+      "name": "退费退课",
+      "category": "new",
+      "sort_order": 13,
+      "description": "以退费、退课为由的诈骗",
+      "keywords": [
+        { "pattern": "退费", "weight": 8, "is_regex": false },
+        { "pattern": "退课", "weight": 8, "is_regex": false }
+      ]
+    }
+  ],
+  "theft_types": [
+    {
+      "id": "ruhu",
+      "name": "入户盗窃",
+      "sort_order": 1,
+      "is_default": false,
+      "keywords": ["入户", "家中", "住宅", "出租房", "卧室", "房间内", "楼前间", "房内", "家里", "租房", "宿舍", "溜门", "翻窗", "撬门", "撬锁", "储物间", "地下室"],
+      "regex_patterns": []
+    },
+    {
+      "id": "feiyingye",
+      "name": "盗窃非营业期间商店",
+      "sort_order": 2,
+      "is_default": false,
+      "keywords": ["非营业", "关门后", "打烊后"],
+      "regex_patterns": ["夜间.*店", "凌晨.*店"]
+    },
+    {
+      "id": "yingye",
+      "name": "盗窃营业期间商店",
+      "sort_order": 3,
+      "is_default": false,
+      "keywords": ["购物中心", "超市", "便利店", "货架上", "柜台", "菜市场", "摊位"],
+      "regex_patterns": ["商店.*货架", "店内.*被偷", "营业.*店", "菜市场.*摊位"]
+    },
+    {
+      "id": "chenei",
+      "name": "盗窃车内物品",
+      "sort_order": 4,
+      "is_default": false,
+      "keywords": ["车内", "拉车门", "砸车窗", "车窗", "轿车内", "面包车内", "车里的", "汽车内", "后备箱"],
+      "regex_patterns": []
+    },
+    {
+      "id": "putong",
+      "name": "普通盗窃",
+      "sort_order": 5,
+      "is_default": true,
+      "keywords": [],
+      "regex_patterns": []
+    }
+  ],
+  "contact_keywords": ["当面", "现金", "邻居", "朋友", "亲戚", "熟人", "同事", "老乡", "借钱", "应会", "登门", "上门", "见面", "线下", "现场", "当场", "手把手", "地推", "街头", "路边", "掉包", "调包", "假币", "假钞", "金元宝", "古董", "看相", "算命", "消灾", "做法事", "货到付款", "面对面", "现金交付"],
+  "non_contact_keywords": ["网络", "网上", "电话", "短信", "微信", "QQ", "抖音", "快手", "App", "链接", "网址", "二维码", "扫码", "转账", "银行卡", "支付宝", "充值", "提现", "验证码", "客服", "平台", "刷单", "返利", "公检法", "安全账户", "贷款App", "网贷"],
+  "districts": [
+    { "name": "椒江", "sort_order": 1, "police_stations": ["府前", "葭沚", "白云", "海门", "洪家", "章安", "前所", "三甲", "下陈", "大陈"] },
+    { "name": "黄岩", "sort_order": 2, "police_stations": ["东城", "西城", "南城", "北城", "新前", "江口", "院桥", "宁溪", "头陀", "沙埠", "高桥", "北洋", "澄江"] },
+    { "name": "路桥", "sort_order": 3, "police_stations": ["路北", "路南", "螺洋", "峰江", "新桥", "横街", "蓬街", "金清", "桐屿", "新城"] },
+    { "name": "临海", "sort_order": 4, "police_stations": ["古城", "大洋", "江南", "大田", "邵家渡", "东塍", "汛桥", "桃渚", "上盘", "杜桥", "涌泉", "小芝", "沿江", "括苍", "永丰", "河头", "白水洋"] },
+    { "name": "温岭", "sort_order": 5, "police_stations": ["太平", "城东", "城西", "城北", "横峰", "泽国", "大溪", "松门", "箬横", "新河", "石塘", "滨海", "城南", "石桥头", "温峤", "坞根"] },
+    { "name": "玉环", "sort_order": 6, "police_stations": ["玉城", "坎门", "大麦屿", "楚门", "清港", "芦浦", "干江", "沙门", "龙溪"] },
+    { "name": "天台", "sort_order": 7, "police_stations": ["始丰", "福溪", "赤城", "白鹤", "石梁", "街头", "平桥", "坦头", "三合", "洪畴"] },
+    { "name": "仙居", "sort_order": 8, "police_stations": ["安洲", "横溪", "白塔", "田市", "官路", "下各", "朱溪", "埠头", "皤滩", "福应", "南峰"] },
+    { "name": "三门", "sort_order": 9, "police_stations": ["海游", "沙柳", "珠岙", "亭旁", "健跳", "六敖", "横渡", "花桥", "浦坝港"] },
+    { "name": "新区", "sort_order": 10, "police_stations": ["集聚", "高新", "开发区"] }
+  ],
+  "sample_cases": [
+    {
+      "batch_id": "seed-001",
+      "case_name": "网络刷单诈骗案",
+      "district": "椒江",
+      "victim_name": "张某某",
+      "cause": "诈骗",
+      "description": "受害人通过微信添加陌生人后，被引导下载App做刷单返利任务，前期返还小额佣金后，受害人加大投入，被骗共计转账85000元。",
+      "amount": 85000,
+      "case_time": "2026-04-29T10:30:00Z",
+      "case_category": "fraud"
+    },
+    {
+      "batch_id": "seed-001",
+      "case_name": "虚假投资理财案",
+      "district": "黄岩",
+      "victim_name": "李某",
+      "cause": "诈骗",
+      "description": "受害人在抖音上认识自称投资导师的人，被拉入炒股群，下载虚假股票App进行投资，累计转账256000元后无法提现。",
+      "amount": 256000,
+      "case_time": "2026-04-30T14:20:00Z",
+      "case_category": "fraud"
+    },
+    {
+      "batch_id": "seed-001",
+      "case_name": "冒充公检法诈骗案",
+      "district": "路桥",
+      "victim_name": "王某某",
+      "cause": "诈骗",
+      "description": "嫌疑人冒充公安机关工作人员致电受害人，称其涉嫌洗钱，要求将资金转入安全账户配合调查，受害人转账120000元。",
+      "amount": 120000,
+      "case_time": "2026-05-01T09:15:00Z",
+      "case_category": "fraud"
+    },
+    {
+      "batch_id": "seed-001",
+      "case_name": "入户盗窃案",
+      "district": "温岭",
+      "victim_name": "陈某",
+      "cause": "盗窃",
+      "description": "嫌疑人翻窗进入受害人家中，盗走现金及金器若干。",
+      "amount": 12000,
+      "case_time": "2026-05-01T03:00:00Z",
+      "case_category": "theft"
+    },
+    {
+      "batch_id": "seed-001",
+      "case_name": "盗窃车内物品案",
+      "district": "临海",
+      "victim_name": "赵某某",
+      "cause": "盗窃",
+      "description": "嫌疑人拉车门进入轿车内，盗走车内现金及笔记本电脑。",
+      "amount": 8500,
+      "case_time": "2026-05-02T01:30:00Z",
+      "case_category": "theft"
+    }
+  ]
+}

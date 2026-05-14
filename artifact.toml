@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "警务智能研判工作台"
+version = "1.0.0"
+id = "artifacts/police-workbench"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20230
+
+[services.development]
+run = "pnpm --filter @workspace/police-workbench run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/police-workbench", "run", "build" ]
+publicDir = "artifacts/police-workbench/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20230"
+BASE_PATH = "/"
